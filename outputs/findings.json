@@ -1,0 +1,81 @@
+{
+  "quote_vs_price_by_month": {
+    "1": 0.996,
+    "2": 0.996,
+    "3": 0.997,
+    "4": -0.993,
+    "5": -0.994,
+    "6": 0.997,
+    "7": -0.993,
+    "8": -0.02,
+    "9": 0.997,
+    "10": -0.994
+  },
+  "quote_vs_miles_by_month": {
+    "1": -0.723,
+    "2": -0.718,
+    "3": -0.706,
+    "4": 0.721,
+    "5": 0.727,
+    "6": -0.704,
+    "7": 0.727,
+    "8": 0.016,
+    "9": -0.705,
+    "10": 0.718
+  },
+  "quote_vs_miles_valid_min": -0.153740292367051,
+  "quote_vs_miles_valid_max": 0.2089506681713313,
+  "quote_vs_our_price_valid": -0.008807409226103305,
+  "quote_r2_from_other_columns_valid": -0.011377418972889908,
+  "bad_prices": 677,
+  "bad_share": 0.014104166666666666,
+  "bad_too_high": 340,
+  "bad_too_low": 337,
+  "bad_smallest_factor": 2.2628079600889315,
+  "good_largest_factor": 1.0763697414686981,
+  "cleaning_train": {
+    "negative_weight": 292,
+    "missing_weight": 300,
+    "missing_market_index": 374
+  },
+  "negative_weight_valid": 145,
+  "missing_weight_valid": 165,
+  "missing_index_valid": 249,
+  "at_70_miles_train": 48,
+  "odd_distance_ratio": 111,
+  "odd_distance_ratio_over_100mi": 16,
+  "new_cities": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "loads_with_new_city": 1447,
+  "loads_with_laredo": 195,
+  "market_steps_train_and_valid": [
+    "2025-04-16",
+    "2025-07-25",
+    "2025-10-03"
+  ],
+  "lane_noise_pct": 1.4286916414471917,
+  "lane_premium_pct": 0.9992917788630256,
+  "lane_shrinkage_loads": 2.0440540656790644,
+  "lane_premium_lexington_fort_wayne_pct": 0.7396487081067216,
+  "lexington_fort_wayne_loads": 32,
+  "market_index_slope": 0.12131615768545863,
+  "trend_pct_per_quarter": 1.6189589056818887,
+  "surge_by_31_december_pct": {
+    "Dry Van": 2.783018050756203,
+    "Reefer": 5.617367836494247,
+    "Flatbed": 8.839739476658593
+  },
+  "steps_pct": {
+    "2025-04-16": 0.9468081362143721,
+    "2025-07-25": -1.1838377011511247,
+    "2025-10-03": 1.2998192338200543
+  }
+}

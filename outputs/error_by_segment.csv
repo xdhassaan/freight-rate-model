@@ -1,0 +1,11 @@
+segment,value,loads,mae,mape
+equipment,Dry Van,10686,27.818,1.214
+equipment,Flatbed,3414,29.861,1.224
+equipment,Reefer,4768,31.292,1.211
+distance_band,"(0, 250]",1095,6.197,1.279
+distance_band,"(1000, 2000]",5911,36.285,1.213
+distance_band,"(2000, 4000]",2982,58.695,1.24
+distance_band,"(250, 500]",2970,11.201,1.19
+distance_band,"(500, 1000]",5910,20.109,1.204
+weight_known,missing,115,54.856,2.057
+weight_known,present,18753,28.907,1.21

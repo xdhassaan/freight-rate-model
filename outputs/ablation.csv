@@ -1,0 +1,11 @@
+test,model,loads,mae_all,mae_clean,mape_clean,bias_clean
+May-Jun,Final model,9696,84.175,30.253,1.239,0.002
+May-Jun,without quarter-end surge,9696,93.199,39.322,1.583,-0.421
+May-Jun,without market steps,9696,85.846,31.936,1.278,-0.4
+May-Jun,without trend,9696,86.522,32.612,1.308,-0.438
+May-Jun,without lane premium,9696,87.99,34.135,1.404,-0.053
+Aug-Sep,Final model,9429,78.726,27.843,1.19,0.078
+Aug-Sep,without quarter-end surge,9429,87.74,36.987,1.582,-0.592
+Aug-Sep,without market steps,9429,82.061,31.231,1.313,0.675
+Aug-Sep,without trend,9429,79.938,29.059,1.272,-0.522
+Aug-Sep,without lane premium,9429,82.991,32.169,1.38,0.082

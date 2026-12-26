@@ -1,0 +1,31 @@
+test,model,loads,mae_all,mae_clean,mape_clean,bias_clean
+Random 80/20,Median lookup,9600.0,145.311,97.242,4.255,0.219
+Random 80/20,LightGBM with quote_signal,9600.0,75.398,26.576,1.115,0.015
+Random 80/20,LightGBM without quote_signal,9600.0,82.386,33.653,1.445,0.01
+Random 80/20,LightGBM with my time features,9600.0,82.345,33.609,1.447,0.0
+Random 80/20,Final model,9600.0,76.97,28.153,1.201,0.007
+May-Jun,Median lookup,9696.0,199.811,147.205,6.059,-5.608
+May-Jun,LightGBM with quote_signal,9696.0,129.735,76.556,3.159,-2.043
+May-Jun,LightGBM without quote_signal,9696.0,112.63,58.971,2.439,-1.856
+May-Jun,LightGBM with my time features,9696.0,105.442,51.709,2.164,-1.544
+May-Jun,Final model,9696.0,84.175,30.253,1.239,0.002
+Aug-Sep,Median lookup,9429.0,130.871,80.636,3.618,0.472
+Aug-Sep,LightGBM with quote_signal,9429.0,141.874,92.031,4.378,-0.79
+Aug-Sep,LightGBM without quote_signal,9429.0,98.247,47.609,2.036,-1.121
+Aug-Sep,LightGBM with my time features,9429.0,85.38,34.562,1.523,-0.252
+Aug-Sep,Final model,9429.0,78.726,27.843,1.19,0.078
+Aug only,Median lookup,4759.0,129.694,80.263,3.618,1.303
+Aug only,LightGBM with quote_signal,4759.0,156.601,107.757,5.703,-0.85
+Aug only,LightGBM without quote_signal,4759.0,83.329,33.167,1.461,-0.018
+Aug only,LightGBM with my time features,4759.0,83.316,33.174,1.462,0.018
+Aug only,Final model,4759.0,77.494,27.153,1.175,0.054
+Oct (new market step),Median lookup,4853.0,141.937,81.974,3.669,-0.719
+Oct (new market step),LightGBM with quote_signal,4853.0,123.037,62.814,2.78,-0.822
+Oct (new market step),LightGBM without quote_signal,4853.0,120.406,60.112,2.534,1.979
+Oct (new market step),LightGBM with my time features,4853.0,110.093,49.63,2.071,-1.728
+Oct (new market step),Final model,4853.0,97.034,36.42,1.574,-1.192
+Unseen cities,Median lookup,11334.75,145.86,96.453,4.26,0.235
+Unseen cities,LightGBM with quote_signal,11334.75,77.475,27.229,1.146,0.034
+Unseen cities,LightGBM without quote_signal,11334.75,86.052,35.931,1.545,0.018
+Unseen cities,LightGBM with my time features,11334.75,85.998,35.882,1.544,0.01
+Unseen cities,Final model,11334.75,82.962,32.803,1.4,0.016
